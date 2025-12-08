@@ -142,9 +142,9 @@ Feel free to fork, improve, or build upon it.
 Full-Stack Developer | AI/ML Enthusiast  
 Qatar  
 
-- LinkedIn: *your link here*  
-- Portfolio: *your portfolio link if any*  
-- Email: *your contact email*
+- LinkedIn: https://github.com/MdArshadkhan
+
+- Email: khanarshad03134@gmail.com
 
 ---
 
